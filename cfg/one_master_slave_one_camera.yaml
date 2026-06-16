@@ -1,0 +1,17 @@
+task_description: "one leader follower wrist camera test"
+num_episodes: 10
+save_rate: 30
+skip_static_data: True
+
+hdf5_cfg:
+  dataset_dir: "data/"
+  task_name: "one_master_slave_one_camera"
+
+robotic_arm_cfg:
+  collection_type: "one_master_slave"
+  master_arm_right_topic: "/master_arm_right/joint_states"
+  puppet_arm_right_topic: "/puppet_arm_right/joint_states"
+
+camera_cfg:
+  camera_names: ["cam_right_wrist"]
+  img_right_topic: "/camera_right/color/image_raw"
