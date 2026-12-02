@@ -4,6 +4,8 @@ Record Metal arm demonstrations from ROS 2 Humble topics into per-episode HDF5 f
 
 This recorder is designed for leader/follower teleoperation workflows. In the common one-leader/one-follower setup, the leader arm joint state is saved as the action and the follower arm joint state is saved as the observation state.
 
+[Metal Arm](https://www.makermods.ai/metal-arm) · [Buy Metal Arm](https://www.makermods.ai/metal-arm-buy) · [Recording guide](docs/metal_ros2_one_master_slave_one_camera.md) · [MakerMods Lab](https://github.com/makermods-robotics/makermodslab) · [Discord](https://discord.gg/HpXj3ynhhF)
+
 ## Requirements
 
 - Ubuntu 22.04 LTS
